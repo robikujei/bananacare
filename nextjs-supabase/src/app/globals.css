@@ -14,4 +14,5 @@ body{font-size:16px;line-height:1.55;letter-spacing:-.006em}h1,h2,h3,p{margin-to
 @media(max-width:520px){body{font-size:15px}.shell{padding-top:26px;padding-bottom:44px}.page-head{margin-bottom:26px}.stats{gap:12px}.stats article{padding:18px}.stats strong{font-size:1.5rem}.card,.auth-card{padding:22px}.feature-grid article{min-height:0;padding:22px}.actions{margin-top:22px}.button,button{min-height:44px}}
 .auth-card .form-grid{align-items:start;row-gap:14px}.auth-card .form-grid>label{margin-top:0}.auth-card .form-grid input{display:block}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.grid>.card{width:100%;min-width:0}
+.profile-card{margin-bottom:20px}
 @media(max-width:800px){.grid{grid-template-columns:1fr}}
